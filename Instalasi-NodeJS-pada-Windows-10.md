@@ -24,4 +24,6 @@ Instalasi NodeJS :
 3. Ikuti petunjuk dan User Agreement. Dan tunggu sampai installasi selesai.
 versi yang digunakan NodeJS v12.16.1
 
-![](![nonpm](https://user-images.githubusercontent.com/62317618/76923954-7feac000-6907-11ea-8d0e-947e474e9c36.jpeg))
+Instalasi :
+
+![nonpm](https://user-images.githubusercontent.com/62317618/76927847-8d597780-6912-11ea-937b-8017f1475a4d.jpeg)
