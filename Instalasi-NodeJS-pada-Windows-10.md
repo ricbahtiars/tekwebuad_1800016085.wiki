@@ -25,5 +25,4 @@ Instalasi NodeJS :
 versi yang digunakan NodeJS v12.16.1
 
 Instalasi :
-
-https://user-images.githubusercontent.com/62317618/76927847-8d597780-6912-11ea-937b-8017f1475a4d.jpeg
+![nonpm](https://user-images.githubusercontent.com/62317618/76928181-52a40f00-6913-11ea-9a8d-f24ed7dceb77.png)
